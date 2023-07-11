@@ -3,7 +3,7 @@
 我在 [arxiv-sanity-lite.com](https://arxiv-sanity-lite.com) 上运行这个代码的实时版本。
 
 ![[11007331f91dde608e89775c9e29d9a7.png](https://github.com/Lwgfangz/doc/blob/main/screenshot.jpg)](en-resource://database/72862:0)
-
+https://github.com/Lwgfangz/doc/blob/main/screenshot.jpg
 
 #### 运行
 
