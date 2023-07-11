@@ -1,5 +1,3 @@
-# arxiv-sanity-lite
-
 这是一个更轻量级的 arxiv-sanity 从头开始的重写版本。定期从 arxiv API 轮询新的论文。然后允许用户标记感兴趣的论文，并根据论文摘要的 tfidf 特征的 SVMs 为每个标签推荐新的论文。允许用户在一个漂亮的 web UI 中搜索、排名、排序、切片和切块这些结果。最后，arxiv-sanity-lite 可以根据你的标签向你发送每日新论文推荐的电子邮件。策划你的标签，跟踪你领域的最新论文，不要错过！
 
 我在 [arxiv-sanity-lite.com](https://arxiv-sanity-lite.com) 上运行这个代码的实时版本。
